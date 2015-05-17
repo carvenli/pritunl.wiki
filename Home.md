@@ -9,4 +9,5 @@
 ### Topics
 
 * [Logs](https://github.com/pritunl/pritunl/wiki/Logs)
+* [Replicated Servers](https://github.com/pritunl/pritunl/wiki/Replicated-Servers)
 * [Single Sign-On](https://github.com/pritunl/pritunl/wiki/Single-Sign-On)
