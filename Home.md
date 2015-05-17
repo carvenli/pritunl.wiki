@@ -5,3 +5,7 @@
 * [Organization](https://github.com/pritunl/pritunl/wiki/Organization)
 * [User](https://github.com/pritunl/pritunl/wiki/User)
 * [Server](https://github.com/pritunl/pritunl/wiki/Server)
+
+### Topics
+
+* [Single Sign On](https://github.com/pritunl/pritunl/wiki/Single-Sign-On)
