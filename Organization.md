@@ -4,3 +4,7 @@ An organization represents a group of users. Each organization will generate an 
 
 ##### Name
 Name of organization.
+
+## Debugging
+
+Holding shift or ctrl and clicking the green "Organization" label will display the org id and user ids. The server and server link users will also be displayed. These hidden users are used for running servers and connecting linked servers, removing the users could disrupt server connectivity.
