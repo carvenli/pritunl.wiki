@@ -11,3 +11,4 @@
 * [Logs](https://github.com/pritunl/pritunl/wiki/Logs)
 * [Replicated Servers](https://github.com/pritunl/pritunl/wiki/Replicated-Servers)
 * [Single Sign-On](https://github.com/pritunl/pritunl/wiki/Single-Sign-On)
+* [Emailing User Configurations](https://github.com/pritunl/pritunl/wiki/Emailing-User-Configurations)
