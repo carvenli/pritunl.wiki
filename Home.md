@@ -8,4 +8,5 @@
 
 ### Topics
 
-* [Single Sign On](https://github.com/pritunl/pritunl/wiki/Single-Sign-On)
+* [Logs](https://github.com/pritunl/pritunl/wiki/Logs)
+* [Single Sign-On](https://github.com/pritunl/pritunl/wiki/Single-Sign-On)
