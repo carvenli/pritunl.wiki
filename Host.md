@@ -1,0 +1,1 @@
+A host represents a Pritunl instance in a Enterprise cluster.
