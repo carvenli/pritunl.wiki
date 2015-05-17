@@ -8,6 +8,7 @@
 
 ### Topics
 
+* [Enterprise Subscription](https://github.com/pritunl/pritunl/wiki/Enterprise-Subscription)
 * [Logs](https://github.com/pritunl/pritunl/wiki/Logs)
 * [Large Deployments and Limits](https://github.com/pritunl/pritunl/wiki/Large-Deployments-and-Limits)
 * [Replicated Servers](https://github.com/pritunl/pritunl/wiki/Replicated-Servers)
