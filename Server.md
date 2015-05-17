@@ -1,7 +1,7 @@
 ## Settings
 
 ##### Name
-Name of the server
+Name of the server.
 
 ##### Port
 Port number that vpn server will run on. Multiple servers cannot use the same port. When this setting is changed users must download their OpenVPN configuration file again. Pritunl clients will automatically update.
@@ -73,6 +73,9 @@ Allow client-to-client communication.
 
 ##### Enable Debugging Output
 Show verbose output for the server. This should not be enabled on a production server.
+
+##### Replication Count
+Available only with Enterprise subscription. The number of hosts that the server will run on. If there is not enough hosts online to satisfy the replication count the server will still run on the available hosts and be in the online state.
 
 ## Debugging
 
