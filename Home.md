@@ -5,6 +5,7 @@
 * [Organization](https://github.com/pritunl/pritunl/wiki/Organization)
 * [User](https://github.com/pritunl/pritunl/wiki/User)
 * [Server](https://github.com/pritunl/pritunl/wiki/Server)
+* [Host](https://github.com/pritunl/pritunl/wiki/Host)
 
 ### Topics
 
