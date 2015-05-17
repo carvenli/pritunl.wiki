@@ -1,0 +1,1 @@
+The Enterprise subscription provides several useful features for large deployments such as distributed and replicated servers with automatic server failover. The Enterprise subscription applies to a single Pritunl cluster with no limits on the number of servers, hosts, users or organizations in the cluster. Additional clusters will need an additional subscription.
