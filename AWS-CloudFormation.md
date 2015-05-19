@@ -1,0 +1,1 @@
+CloudFormation can be used to handle Pritunl Enterprise deployments. The template is available in the [aws directory](https://raw.githubusercontent.com/pritunl/pritunl/master/aws/pritunl.json). The template will have parameters for a MongoDB cluster and the size of the stack. To add and remove Pritunl instances from the stack, select the stack and update the stack size.
