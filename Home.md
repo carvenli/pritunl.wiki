@@ -10,7 +10,7 @@
 ### Topics
 
 * [Enterprise Subscription](https://github.com/pritunl/pritunl/wiki/Enterprise-Subscription)
-* [Logs](https://github.com/pritunl/pritunl/wiki/Logs)
+* [Logs and Debugging](https://github.com/pritunl/pritunl/wiki/Logs-and-Debugging)
 * [Large Deployments and Limits](https://github.com/pritunl/pritunl/wiki/Large-Deployments-and-Limits)
 * [Replicated Servers](https://github.com/pritunl/pritunl/wiki/Replicated-Servers)
 * [Single Sign-On](https://github.com/pritunl/pritunl/wiki/Single-Sign-On)
