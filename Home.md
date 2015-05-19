@@ -16,6 +16,7 @@
 * [Single Sign-On](https://github.com/pritunl/pritunl/wiki/Single-Sign-On)
 * [Emailing User Configurations](https://github.com/pritunl/pritunl/wiki/Emailing-User-Configurations)
 * [Pooling Users and DH Parameters](https://github.com/pritunl/pritunl/wiki/Pooling-Users-and-DH-Parameters)
+* [AWS CloudFormation](https://github.com/pritunl/pritunl/wiki/AWS-CloudFormation)
 
 ### Tutorials
 
