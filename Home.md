@@ -17,6 +17,7 @@
 * [Emailing User Configurations](https://github.com/pritunl/pritunl/wiki/Emailing-User-Configurations)
 * [Pooling Users and DH Parameters](https://github.com/pritunl/pritunl/wiki/Pooling-Users-and-DH-Parameters)
 * [AWS CloudFormation](https://github.com/pritunl/pritunl/wiki/AWS-CloudFormation)
+* [Custom Server SSL Certificate](https://github.com/pritunl/pritunl/wiki/Custom-Server-SSL-Certificate)
 
 ### Tutorials
 
